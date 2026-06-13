@@ -168,6 +168,9 @@ class TransactionService extends ChangeNotifier {
   }
 
   double get totalBalance {
+    if (isFirebaseEnabled) {
+      return totalIncome - totalExpense;
+    }
     return _startingBalance + totalIncome - totalExpense;
   }
 
