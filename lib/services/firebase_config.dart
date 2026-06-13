@@ -6,11 +6,11 @@ class FirebaseConfig {
 
   // Masukkan informasi Firebase Console Anda di bawah ini:
   static const FirebaseOptions currentPlatform = FirebaseOptions(
-    apiKey: "MASUKKAN_API_KEY_ANDA_DISINI",
-    appId: "MASUKKAN_APP_ID_ANDA_DISINI",
-    messagingSenderId: "MASUKKAN_SENDER_ID_ANDA_DISINI",
-    projectId: "MASUKKAN_PROJECT_ID_ANDA_DISINI",
-    storageBucket: "MASUKKAN_STORAGE_BUCKET_ANDA_DISINI",
+    apiKey: "AIzaSyAvcGF1sFqUZwmEJvlMMRxtWBVi29wmQRE",
+    appId: "1:1009001251553:web:de2d82c4614097087a2da0",
+    messagingSenderId: "1009001251553",
+    projectId: "cashclass-6ed13",
+    storageBucket: "cashclass-6ed13.firebasestorage.app",
   );
 
   // Fungsi utilitas untuk memeriksa apakah konfigurasi sudah diisi oleh pengguna

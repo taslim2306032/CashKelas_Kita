@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Web/Node dependencies
+node_modules/
+package.json
+package-lock.json
+.eslintcache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
