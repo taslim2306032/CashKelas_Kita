@@ -913,6 +913,24 @@ class _DashboardScreenState extends State<DashboardScreen> {
             ),
             child: Column(
               children: [
+                // Status Koneksi Firebase
+                ListTile(
+                  leading: Icon(
+                    service.isFirebaseEnabled ? Icons.cloud_done_rounded : Icons.cloud_off_rounded,
+                    color: service.isFirebaseEnabled ? const Color(0xFF34D399) : Colors.orangeAccent,
+                  ),
+                  title: Text('Status Koneksi Database', style: GoogleFonts.plusJakartaSans(color: Colors.white, fontSize: 14)),
+                  subtitle: Text(
+                    service.isFirebaseEnabled ? 'Terhubung (Cloud Firestore)' : 'Offline (Memori Lokal)',
+                    style: GoogleFonts.plusJakartaSans(
+                      color: service.isFirebaseEnabled ? const Color(0xFF34D399) : const Color(0xFF94A3B8),
+                      fontSize: 12,
+                      fontWeight: service.isFirebaseEnabled ? FontWeight.bold : FontWeight.normal,
+                    ),
+                  ),
+                ),
+                Divider(color: Colors.white.withOpacity(0.05), height: 1),
+
                 // Edit Class Name
                 ListTile(
                   leading: const Icon(Icons.school_outlined, color: Color(0xFF34D399)),
