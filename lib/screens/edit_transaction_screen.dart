@@ -282,8 +282,8 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(
                             color: !_isIncome 
-                                ? Colors.redAccent.withOpacity(0.4) 
-                                : Colors.white.withOpacity(0.05),
+                                ? Colors.redAccent.withValues(alpha: 0.4) 
+                                : Colors.white.withValues(alpha: 0.05),
                             width: 1.5,
                           ),
                         ),
@@ -328,8 +328,8 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                           borderRadius: BorderRadius.circular(14),
                           border: Border.all(
                             color: _isIncome 
-                                ? const Color(0xFF10B981).withOpacity(0.6) 
-                                : Colors.white.withOpacity(0.05),
+                                ? const Color(0xFF10B981).withValues(alpha: 0.6) 
+                                : Colors.white.withValues(alpha: 0.05),
                             width: 1.5,
                           ),
                         ),
@@ -382,7 +382,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                   prefixIcon: const Icon(Icons.monetization_on_outlined, color: Color(0xFF10B981)),
                   enabledBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
-                    borderSide: BorderSide(color: Colors.white.withOpacity(0.1)),
+                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.1)),
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
@@ -397,7 +397,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                     borderSide: const BorderSide(color: Colors.redAccent, width: 1.5),
                   ),
                   filled: true,
-                  fillColor: const Color(0xFF1E293B).withOpacity(0.5),
+                  fillColor: const Color(0xFF1E293B).withValues(alpha: 0.5),
                 ),
                 validator: (value) {
                   if (value == null || value.isEmpty) {
@@ -425,9 +425,9 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
                 decoration: BoxDecoration(
-                  color: const Color(0xFF1E293B).withOpacity(0.5),
+                  color: const Color(0xFF1E293B).withValues(alpha: 0.5),
                   borderRadius: BorderRadius.circular(16),
-                  border: Border.all(color: Colors.white.withOpacity(0.1)),
+                  border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
                 ),
                 child: DropdownButtonHideUnderline(
                   child: DropdownButton<String>(
@@ -470,9 +470,9 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                 child: Container(
                   padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 18),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF1E293B).withOpacity(0.5),
+                    color: const Color(0xFF1E293B).withValues(alpha: 0.5),
                     borderRadius: BorderRadius.circular(16),
-                    border: Border.all(color: Colors.white.withOpacity(0.1)),
+                    border: Border.all(color: Colors.white.withValues(alpha: 0.1)),
                   ),
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -509,14 +509,14 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                 decoration: InputDecoration(
                   enabledBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
-                    borderSide: BorderSide(color: Colors.white.withOpacity(0.1)),
+                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.1)),
                   ),
                   focusedBorder: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(16),
                     borderSide: const BorderSide(color: Color(0xFF10B981), width: 1.5),
                   ),
                   filled: true,
-                  fillColor: const Color(0xFF1E293B).withOpacity(0.5),
+                  fillColor: const Color(0xFF1E293B).withValues(alpha: 0.5),
                 ),
               ),
               const SizedBox(height: 36),
@@ -552,7 +552,7 @@ class _EditTransactionScreenState extends State<EditTransactionScreen> {
                           borderRadius: BorderRadius.circular(16),
                         ),
                         elevation: 4,
-                        shadowColor: const Color(0xFF10B981).withOpacity(0.4),
+                        shadowColor: const Color(0xFF10B981).withValues(alpha: 0.4),
                       ),
                       child: Text(
                         'Simpan Perubahan',

@@ -59,10 +59,10 @@ class _LoginScreenState extends State<LoginScreen> {
                       child: Container(
                         padding: const EdgeInsets.all(18),
                         decoration: BoxDecoration(
-                          color: const Color(0xFF10B981).withOpacity(0.1),
+                          color: const Color(0xFF10B981).withValues(alpha: 0.1),
                           shape: BoxShape.circle,
                           border: Border.all(
-                            color: const Color(0xFF10B981).withOpacity(0.3),
+                            color: const Color(0xFF10B981).withValues(alpha: 0.3),
                             width: 2,
                           ),
                         ),
@@ -102,14 +102,14 @@ class _LoginScreenState extends State<LoginScreen> {
                     Container(
                       padding: const EdgeInsets.all(24),
                       decoration: BoxDecoration(
-                        color: const Color(0xFF1E293B).withOpacity(0.7),
+                        color: const Color(0xFF1E293B).withValues(alpha: 0.7),
                         borderRadius: BorderRadius.circular(24),
                         border: Border.all(
-                          color: Colors.white.withOpacity(0.08),
+                          color: Colors.white.withValues(alpha: 0.08),
                         ),
                         boxShadow: [
                           BoxShadow(
-                            color: Colors.black.withOpacity(0.3),
+                            color: Colors.black.withValues(alpha: 0.3),
                             blurRadius: 24,
                             offset: const Offset(0, 12),
                           ),
@@ -137,7 +137,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               prefixIcon: const Icon(Icons.email_outlined, color: Color(0xFF10B981)),
                               enabledBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(16),
-                                borderSide: BorderSide(color: Colors.white.withOpacity(0.1)),
+                                borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.1)),
                               ),
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(16),
@@ -152,7 +152,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                 borderSide: const BorderSide(color: Colors.redAccent, width: 1.5),
                               ),
                               filled: true,
-                              fillColor: const Color(0xFF0F172A).withOpacity(0.5),
+                              fillColor: const Color(0xFF0F172A).withValues(alpha: 0.5),
                             ),
                             validator: (value) {
                               if (value == null || value.isEmpty) {
@@ -187,7 +187,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                               enabledBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(16),
-                                borderSide: BorderSide(color: Colors.white.withOpacity(0.1)),
+                                borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.1)),
                               ),
                               focusedBorder: OutlineInputBorder(
                                 borderRadius: BorderRadius.circular(16),
@@ -202,7 +202,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                 borderSide: const BorderSide(color: Colors.redAccent, width: 1.5),
                               ),
                               filled: true,
-                              fillColor: const Color(0xFF0F172A).withOpacity(0.5),
+                              fillColor: const Color(0xFF0F172A).withValues(alpha: 0.5),
                             ),
                             validator: (value) {
                               if (value == null || value.isEmpty) {
@@ -226,7 +226,7 @@ class _LoginScreenState extends State<LoginScreen> {
                                 borderRadius: BorderRadius.circular(16),
                               ),
                               elevation: 4,
-                              shadowColor: const Color(0xFF10B981).withOpacity(0.4),
+                              shadowColor: const Color(0xFF10B981).withValues(alpha: 0.4),
                             ),
                             child: Center(
                               child: Text(

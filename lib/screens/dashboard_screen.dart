@@ -43,7 +43,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 Container(
                   padding: const EdgeInsets.all(8),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF10B981).withOpacity(0.1),
+                    color: const Color(0xFF10B981).withValues(alpha: 0.1),
                     borderRadius: BorderRadius.circular(12),
                   ),
                   child: const Icon(
@@ -174,7 +174,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
               borderRadius: BorderRadius.circular(24),
               boxShadow: [
                 BoxShadow(
-                  color: const Color(0xFF059669).withOpacity(0.3),
+                  color: const Color(0xFF059669).withValues(alpha: 0.3),
                   blurRadius: 16,
                   offset: const Offset(0, 8),
                 ),
@@ -188,7 +188,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   style: GoogleFonts.plusJakartaSans(
                     fontSize: 13,
                     fontWeight: FontWeight.w500,
-                    color: Colors.white.withOpacity(0.8),
+                    color: Colors.white.withValues(alpha: 0.8),
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -204,7 +204,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                   decoration: BoxDecoration(
-                    color: Colors.black.withOpacity(0.2),
+                    color: Colors.black.withValues(alpha: 0.2),
                     borderRadius: BorderRadius.circular(30),
                   ),
                   child: Text(
@@ -231,7 +231,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   decoration: BoxDecoration(
                     color: const Color(0xFF1E293B),
                     borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: Colors.white.withOpacity(0.05)),
+                    border: Border.all(color: Colors.white.withValues(alpha: 0.05)),
                   ),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -241,7 +241,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                           Container(
                             padding: const EdgeInsets.all(6),
                             decoration: BoxDecoration(
-                              color: const Color(0xFF10B981).withOpacity(0.1),
+                              color: const Color(0xFF10B981).withValues(alpha: 0.1),
                               shape: BoxShape.circle,
                             ),
                             child: const Icon(
@@ -281,7 +281,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   decoration: BoxDecoration(
                     color: const Color(0xFF1E293B),
                     borderRadius: BorderRadius.circular(20),
-                    border: Border.all(color: Colors.white.withOpacity(0.05)),
+                    border: Border.all(color: Colors.white.withValues(alpha: 0.05)),
                   ),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -291,7 +291,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                           Container(
                             padding: const EdgeInsets.all(6),
                             decoration: BoxDecoration(
-                              color: Colors.redAccent.withOpacity(0.1),
+                              color: Colors.redAccent.withValues(alpha: 0.1),
                               shape: BoxShape.circle,
                             ),
                             child: const Icon(
@@ -357,7 +357,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     padding: const EdgeInsets.symmetric(vertical: 36.0),
                     child: Column(
                       children: [
-                        Icon(Icons.notes_rounded, color: Colors.white.withOpacity(0.15), size: 48),
+                        Icon(Icons.notes_rounded, color: Colors.white.withValues(alpha: 0.15), size: 48),
                         const SizedBox(height: 12),
                         Text(
                           'Belum ada transaksi.',
@@ -389,9 +389,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
                       child: Container(
                         padding: const EdgeInsets.all(16),
                         decoration: BoxDecoration(
-                          color: const Color(0xFF1E293B).withOpacity(0.6),
+                          color: const Color(0xFF1E293B).withValues(alpha: 0.6),
                           borderRadius: BorderRadius.circular(16),
-                          border: Border.all(color: Colors.white.withOpacity(0.04)),
+                          border: Border.all(color: Colors.white.withValues(alpha: 0.04)),
                         ),
                         child: Row(
                           children: [
@@ -400,8 +400,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
                               padding: const EdgeInsets.all(10),
                               decoration: BoxDecoration(
                                 color: tx['isIncome']
-                                    ? const Color(0xFF10B981).withOpacity(0.1)
-                                    : Colors.redAccent.withOpacity(0.1),
+                                    ? const Color(0xFF10B981).withValues(alpha: 0.1)
+                                    : Colors.redAccent.withValues(alpha: 0.1),
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Icon(
@@ -452,7 +452,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                                     decoration: BoxDecoration(
-                                      color: (tx['statusColor'] as Color).withOpacity(0.1),
+                                      color: (tx['statusColor'] as Color).withValues(alpha: 0.1),
                                       borderRadius: BorderRadius.circular(4),
                                     ),
                                     child: Text(
@@ -525,7 +525,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
             decoration: BoxDecoration(
               color: const Color(0xFF1E293B),
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.white.withOpacity(0.05)),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.05)),
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -620,9 +620,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
           Container(
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B).withOpacity(0.6),
+              color: const Color(0xFF1E293B).withValues(alpha: 0.6),
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.white.withOpacity(0.05)),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.05)),
             ),
             child: categorySums.isEmpty
                 ? Center(
@@ -755,7 +755,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     color: const Color(0xFF1E293B),
                     borderRadius: BorderRadius.circular(20),
                     border: Border.all(
-                      color: isOver ? Colors.redAccent.withOpacity(0.2) : Colors.white.withOpacity(0.04),
+                      color: isOver ? Colors.redAccent.withValues(alpha: 0.2) : Colors.white.withValues(alpha: 0.04),
                     ),
                   ),
                   child: Column(
@@ -765,7 +765,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                           Container(
                             padding: const EdgeInsets.all(8),
                             decoration: BoxDecoration(
-                              color: progressColor.withOpacity(0.1),
+                              color: progressColor.withValues(alpha: 0.1),
                               shape: BoxShape.circle,
                             ),
                             child: Icon(icon, color: progressColor, size: 20),
@@ -870,14 +870,14 @@ class _DashboardScreenState extends State<DashboardScreen> {
             decoration: BoxDecoration(
               color: const Color(0xFF1E293B),
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.white.withOpacity(0.05)),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.05)),
             ),
             child: Row(
               children: [
                 Container(
                   padding: const EdgeInsets.all(12),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF10B981).withOpacity(0.1),
+                    color: const Color(0xFF10B981).withValues(alpha: 0.1),
                     shape: BoxShape.circle,
                   ),
                   child: const Icon(Icons.person_rounded, color: Color(0xFF34D399), size: 32),
@@ -907,9 +907,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
           // Action Items
           Container(
             decoration: BoxDecoration(
-              color: const Color(0xFF1E293B).withOpacity(0.6),
+              color: const Color(0xFF1E293B).withValues(alpha: 0.6),
               borderRadius: BorderRadius.circular(20),
-              border: Border.all(color: Colors.white.withOpacity(0.05)),
+              border: Border.all(color: Colors.white.withValues(alpha: 0.05)),
             ),
             child: Column(
               children: [
@@ -929,7 +929,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                     ),
                   ),
                 ),
-                Divider(color: Colors.white.withOpacity(0.05), height: 1),
+                Divider(color: Colors.white.withValues(alpha: 0.05), height: 1),
 
                 // Edit Class Name
                 ListTile(
@@ -939,7 +939,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   trailing: const Icon(Icons.arrow_forward_ios_rounded, color: Color(0xFF64748B), size: 14),
                   onTap: () => _showEditClassDialog(context, service),
                 ),
-                Divider(color: Colors.white.withOpacity(0.05), height: 1),
+                Divider(color: Colors.white.withValues(alpha: 0.05), height: 1),
                 
                 // Reset Data
                 ListTile(
@@ -949,7 +949,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   trailing: const Icon(Icons.arrow_forward_ios_rounded, color: Color(0xFF64748B), size: 14),
                   onTap: () => _showResetDialog(context, service),
                 ),
-                Divider(color: Colors.white.withOpacity(0.05), height: 1),
+                Divider(color: Colors.white.withValues(alpha: 0.05), height: 1),
 
                 // Version Info
                 ListTile(
@@ -968,7 +968,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
               Navigator.pushReplacementNamed(context, '/login');
             },
             style: ElevatedButton.styleFrom(
-              backgroundColor: Colors.redAccent.withOpacity(0.1),
+              backgroundColor: Colors.redAccent.withValues(alpha: 0.1),
               foregroundColor: Colors.redAccent,
               side: const BorderSide(color: Colors.redAccent, width: 1),
               elevation: 0,
@@ -1017,7 +1017,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
               labelText: 'Nama Kelas',
               labelStyle: const TextStyle(color: Color(0xFF94A3B8)),
               enabledBorder: UnderlineInputBorder(
-                borderSide: BorderSide(color: Colors.white.withOpacity(0.3)),
+                borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.3)),
               ),
               focusedBorder: const UnderlineInputBorder(
                 borderSide: BorderSide(color: Color(0xFF10B981)),
@@ -1027,7 +1027,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(context),
-              child: Text('Batal', style: TextStyle(color: Colors.white.withOpacity(0.6))),
+              child: Text('Batal', style: TextStyle(color: Colors.white.withValues(alpha: 0.6))),
             ),
             ElevatedButton(
               onPressed: () {
@@ -1074,7 +1074,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                   labelText: 'Batas Limit (Rp)',
                   labelStyle: const TextStyle(color: Color(0xFF94A3B8)),
                   enabledBorder: UnderlineInputBorder(
-                    borderSide: BorderSide(color: Colors.white.withOpacity(0.3)),
+                    borderSide: BorderSide(color: Colors.white.withValues(alpha: 0.3)),
                   ),
                   focusedBorder: const UnderlineInputBorder(
                     borderSide: BorderSide(color: Color(0xFF10B981)),
@@ -1086,7 +1086,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(context),
-              child: Text('Batal', style: TextStyle(color: Colors.white.withOpacity(0.6))),
+              child: Text('Batal', style: TextStyle(color: Colors.white.withValues(alpha: 0.6))),
             ),
             ElevatedButton(
               onPressed: () {
@@ -1123,7 +1123,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(context),
-              child: Text('Batal', style: TextStyle(color: Colors.white.withOpacity(0.6))),
+              child: Text('Batal', style: TextStyle(color: Colors.white.withValues(alpha: 0.6))),
             ),
             ElevatedButton(
               onPressed: () {

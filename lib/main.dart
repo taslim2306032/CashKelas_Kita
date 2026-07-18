@@ -40,7 +40,6 @@ class MyApp extends StatelessWidget {
           primary: Color(0xFF10B981), // Emerald
           secondary: Color(0xFF34D399), // Mint Green
           surface: Color(0xFF1E293B), // Slate Grey Card
-          background: Color(0xFF0F172A),
           error: Colors.redAccent,
         ),
         textTheme: GoogleFonts.plusJakartaSansTextTheme(
